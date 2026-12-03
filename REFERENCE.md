@@ -6,9 +6,9 @@
 |Chip|Pin|Function|
 |---|---|---|
 |ESP32 |Gpio19|Uart Tx to rp2040|
+|RP2040|Gpio0 |Uart Rx from esp32|
 |ESP32 |Gpio22|Uart Rx from rp2040|
 |RP2040|Gpio1 |Uart Tx to esp32|
-|RP2040|Gpio0 |Uart Rx from esp32|
 
 #### SWD Connection
 |ESP32|RP2040|Function|
